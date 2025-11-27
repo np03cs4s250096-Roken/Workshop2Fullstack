@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="hero">
+
+  <!-- VIDEO BACKGROUND -->
+  <video autoplay loop muted id="video-background">
+    <source src="mov_bbb.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <span class="logo">Roken Paudel</span>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="menu-toggle" aria-expanded="false" id="menu-button">☰</button>
+  </nav>
+
+  <!-- HERO CONTENT -->
+  <div class="hero-content">
+    <h1>Roken Paudel</h1>
+    <p>Frontend Developer & UI/UX Enthusiast</p>
+  </div>
+
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a passionate software developer with strong skills in UI/UX design and frontend development, focused on creating user-friendly digital experiences.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-container">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Responsive Design</span>
+  </div>
+</section>
+
+<section id="projects" id ="section">
+  <h2>Projects</h2>
+  <div id="projects">
+    <div class="project-card">Project 1</div>
+    <img src="weatherportfolio.jpg"/>
+    <p>Weather forecasting .</p>
+    <div class="project-card">Project 2</div>
+    <img src="calc.jpg"/>
+    <h3>Calculator</h3>
+    <div class="project-card">Project 3</div>
+    <img src="bank.jpg"/>
+    <h3> Banking System <h3>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <form id="contact-form-id">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+
+  <div id="form-message"></div>
+</section>
+
+<footer>
+  <p>© 2025 My Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
